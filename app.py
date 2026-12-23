@@ -16,7 +16,6 @@ HTML_PAGE = """
 <html>
 <head>
     <title>Library Book Tracker</title>
-
     <style>
         body {
             font-family: Arial;
@@ -63,6 +62,8 @@ HTML_PAGE = """
 <div class="container">
 
     <h1>Library Book Tracker</h1>
+<p>Welcome to our Library Management System!</p>
+<p>Manage your books, track issued books and monitor availability.</p>
 
     <h3>Add New Book</h3>
 
